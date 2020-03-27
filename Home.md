@@ -1,4 +1,4 @@
-## Dual Power App
+## World of Jackson
 
 **[World of Jackson](https://github.com/BSA-US/world-of-jackson/wiki/World-of-Jackson)** is an open-source website in development by [BSA Open Tech](https://github.com/BSA-US/world-of-jackson/wiki/BSA-Open-Tech). It will be an interactive feature accessed from the [Dual Power Map](https://github.com/BSA-US/world-of-jackson/wiki/Dual-Power-Map) that presents [Cooperation Jackson (CJ)](https://github.com/BSA-US/world-of-jackson/wiki/Cooperation-Jackson)'s vision of a sustainable [solidarity economy](https://github.com/BSA-US/world-of-jackson/wiki/Solidarity-economy) in Jackson, Mississippi, as well as updates from CJ members. Through example, World of Jackson will show the public the model for the type of [dual power project](https://github.com/BSA-US/world-of-jackson/wiki/Dual-power-project) initially supported by the [Dual Power App](https://github.com/BSA-US/world-of-jackson/wiki/Dual-Power-App).
 
