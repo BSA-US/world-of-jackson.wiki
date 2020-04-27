@@ -21,6 +21,7 @@ Anyone is welcome to contribute to the Dual Power App:
 
 - **If you'd like to be actively involved with the team,** you can [contact us to join the Basecamp](https://blacksocialists.us/contact), and we'll get you set up to join calls, chat with us about the vision, ideas, and design, and get access to more documentation and ways to collaborate.
 - **Anyone outside the team** is welcome to collaborate with us through [issues](https://github.com/BSA-US/dual-power-app/issues) and [pull requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork).
+- **Designers** can add to [this Figma file](https://www.figma.com/file/6b6AfVkexHUCVEBztVM97o/dual-power-app)
 
 ### Tech stack
 
