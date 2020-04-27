@@ -21,6 +21,7 @@ Anyone is welcome to contribute to World of Jackson:
 
 - **If you'd like to be actively involved with the team,** you can [contact us to join the Basecamp](https://blacksocialists.us/contact), and we'll get you set up to join calls, chat with us about the vision, ideas, and design, and get access to more documentation and ways to collaborate.
 - **Anyone outside the team** is welcome to collaborate with us through [issues](https://github.com/BSA-US/world-of-jackson/issues) and [pull requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork).
+- **Designers** can add to [this Figma file](https://www.figma.com/file/Fnz2yTpOqI7YYv05Y7qSEE/world-of-jackson)
 
 ### Tech stack
 
